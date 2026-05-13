@@ -1,0 +1,112 @@
+/*Geral*/
+html{
+    /*Cores*/
+    background-color: #111;
+
+    /*Modelos da caixa*/
+    padding: 0px;
+
+    /*Aparencia*/
+    overflow: hidden;
+}
+
+body{
+    /*Cores*/
+    background-color: midnightblue;
+    color: white;
+
+    /*Escala*/
+    /*A largura sera proporcional a menor dimensão*/
+    min-width: 100vmin;
+    max-width: 100vmin;
+    aspect-ratio: 1;
+
+    /*Modelo da caixa*/
+    margin: 0px auto;
+    padding: 0px;
+}
+
+h1{
+    /*Cores*/
+    background-color: black;
+
+    /*Escala*/
+    width: 100%;
+    max-height: 30%;
+    font-size: 3.5em;
+
+    /*Modelo da caixa*/
+    margin: 0px;
+
+    /*Alinhamento*/
+    text-align: center;
+}
+
+/*Menu*/
+#menu{
+    /*Escala*/
+    width: 100%;
+    height: 100%;
+}
+
+#menu>.container{
+    /*Escala*/
+    width: 100%;
+    height: inherit;
+    max-height: 70%;
+
+    /*Display*/
+    display: flex;
+    flex-direction: column;
+
+    /*Alinhamentos*/
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+/*Select*/ 
+#numCards{
+    /*Cores*/
+    background-color: transparent;
+    color: lightblue;
+
+    /*Escala*/
+    font-size: 4em;
+
+    /*Modelo da caixa*/
+    border: none;
+    outline: none;
+
+    /*Alinhamento*/
+    text-align: center;
+}
+
+#numCards>option{
+    /*Cores*/
+    background: midnightblue;
+}
+
+/*Start Button*/
+#start{
+    /*Cores*/
+    background-color: lightblue;
+
+    /*Escala*/
+    font-size: 2.5em;
+    min-height: 25vmin;
+    max-height: 50vmin;
+    aspect-ratio: 2;
+
+    /*Modelo da caixa*/
+    border-radius: 15vmin;
+}
+
+#start:hover{
+    /*Clarea o botão ao passar o mouse em cima*/
+    box-shadow: lightblue 0px 0px 20px;
+}
+
+/*Hidden*/
+.hidden{
+    display: none !important;
+}
